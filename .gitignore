@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+.venv/
+dist/
+build/
+.stage/
+*.key
+*.pem
+*.safetensors
+.env
+.DS_Store
